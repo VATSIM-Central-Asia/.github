@@ -22,5 +22,5 @@ This project was created and maintained by:
 **Evgeny Vygornitsky (862634)**  
 <a href="https://discord.com/users/362270458193772545"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" width="70" align="center"></a>
 
-**Maxim Nazarov (1599626)**  
+**Maxim Nazyrov (1599626)**  
 <a href="https://discord.com/users/770573674843209758"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" width="70" align="center"></a>
